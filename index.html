@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Database</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header Section -->
+        <header class="header-card">
+            <div class="header-icon">
+                <i class="fas fa-utensils"></i>
+            </div>
+            <h1>Food Database</h1>
+            <p>Search and filter through our comprehensive food inventory</p>
+        </header>
+
+        <!-- Search and Filter Section -->
+        <div class="search-filter-card">
+            <div class="search-container">
+                <div class="search-input-wrapper">
+                    <i class="fas fa-search search-icon"></i>
+                    <input type="text" id="searchInput" placeholder="Search for food items...">
+                </div>
+            </div>
+            
+            <div class="filters-row">
+                <div class="filter-group">
+                    <label>Category:</label>
+                    <select id="categoryFilter">
+                        <option value="all">All Categories</option>
+                        <option value="meat">Meat & Seafood</option>
+                        <option value="fruit">Fruits</option>
+                        <option value="vegetable">Vegetables</option>
+                        <option value="other">Other</option>
+                    </select>
+                </div>
+                
+                <div class="filter-group" id="subcategoryContainer" style="display: none;">
+                    <label>Sub-Category:</label>
+                    <select id="subcategoryFilter">
+                        <option value="all">All Sub-Categories</option>
+                    </select>
+                </div>
+                
+                <button id="resetBtn" class="reset-btn">
+                    <i class="fas fa-redo"></i>
+                    Reset Filters
+                </button>
+            </div>
+        </div>
+
+        <!-- Summary Cards Section -->
+        <div class="summary-cards">
+            <div class="summary-card meat-card">
+                <div class="card-icon">
+                    <i class="fas fa-drumstick-bite"></i>
+                </div>
+                <div class="card-content">
+                    <div class="card-number" id="meatCount">0</div>
+                    <div class="card-label">Meat Items</div>
+                </div>
+            </div>
+            
+            <div class="summary-card vegetable-card">
+                <div class="card-icon">
+                    <i class="fas fa-carrot"></i>
+                </div>
+                <div class="card-content">
+                    <div class="card-number" id="vegetableCount">0</div>
+                    <div class="card-label">Vegetable Items</div>
+                </div>
+            </div>
+            
+            <div class="summary-card fruit-card">
+                <div class="card-icon">
+                    <i class="fas fa-apple-alt"></i>
+                </div>
+                <div class="card-content">
+                    <div class="card-number" id="fruitCount">0</div>
+                    <div class="card-label">Fruit Items</div>
+                </div>
+            </div>
+            
+            <div class="summary-card total-card">
+                <div class="card-icon">
+                    <i class="fas fa-list"></i>
+                </div>
+                <div class="card-content">
+                    <div class="card-number" id="totalCount">0</div>
+                    <div class="card-label">Total Items</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Results Header -->
+        <div class="results-header">
+            <div class="results-info">
+                <span id="resultsCount">0 Items Found</span>
+            </div>
+            <div class="view-toggle">
+                <button id="gridViewBtn" class="view-btn active">
+                    <i class="fas fa-th"></i>
+                </button>
+                <button id="listViewBtn" class="view-btn">
+                    <i class="fas fa-list"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Loading State -->
+        <div id="loading" class="loading">
+            <div class="loading-spinner"></div>
+            <p>Loading products...</p>
+        </div>
+
+        <!-- No Results State -->
+        <div id="noResults" class="no-results" style="display: none;">
+            <div class="no-results-icon">
+                <i class="fas fa-search"></i>
+            </div>
+            <h3>No items found</h3>
+            <p>Try adjusting your search criteria or filters</p>
+        </div>
+
+        <!-- Products Grid -->
+        <div id="productGrid" class="products-grid"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+

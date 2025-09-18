@@ -1,0 +1,2146 @@
+[
+  {
+    "barcode": "44292",
+    "itemCode": "00014709",
+    "description": "FROG MEAT/SKINLESS KG",
+    "descriptionKhmer": "កង្កែប",
+    "category": "meat",
+    "subcategory": "other_meat"
+  },
+  {
+    "barcode": "44469",
+    "itemCode": "00010624",
+    "description": "PORK BOSTON KG",
+    "descriptionKhmer": "សាច់ជ្រូកបីជាន់ (គីឡូ)",
+    "category": "meat",
+    "subcategory": "pork"
+  },
+  {
+    "barcode": "44470",
+    "itemCode": "00010625",
+    "description": "PORK BONE SOUP KG",
+    "descriptionKhmer": "ឆ្អឹងជ្រូកសម្រាប់ស៊ុប (គីឡូ)",
+    "category": "meat",
+    "subcategory": "pork"
+  },
+  {
+    "barcode": "44471",
+    "itemCode": "00010626",
+    "description": "PORK SPARE RIBS KG",
+    "descriptionKhmer": "ឆ្អឹងជំនីជ្រូក (គីឡូ)",
+    "category": "meat",
+    "subcategory": "pork"
+  },
+  {
+    "barcode": "44472",
+    "itemCode": "00010627",
+    "description": "PORK STRIPLOIN KG",
+    "descriptionKhmer": "សាច់ជ្រូកចង្កេះ (គីឡូ)",
+    "category": "meat",
+    "subcategory": "pork"
+  },
+  {
+    "barcode": "44473",
+    "itemCode": "00010628",
+    "description": "PORK LEG KG",
+    "descriptionKhmer": "ជើងជ្រូក (គីឡូ)",
+    "category": "meat",
+    "subcategory": "pork"
+  },
+  {
+    "barcode": "44474",
+    "itemCode": "00010629",
+    "description": "PORK LIVER KG",
+    "descriptionKhmer": "ថ្លើមជ្រូក (គីឡូ)",
+    "category": "meat",
+    "subcategory": "pork"
+  },
+  {
+    "barcode": "44489",
+    "itemCode": "00010642",
+    "description": "PORK MINCED KG",
+    "descriptionKhmer": "សាច់ជ្រូកចិញ្ច្រាំ (គីឡូ)",
+    "category": "meat",
+    "subcategory": "pork"
+  },
+  {
+    "barcode": "44490",
+    "itemCode": "00010643",
+    "description": "PORK SHOULDER KG",
+    "descriptionKhmer": "សាច់ជ្រូកស្មា (គីឡូ)",
+    "category": "meat",
+    "subcategory": "pork"
+  },
+  {
+    "barcode": "44467",
+    "itemCode": "00010622",
+    "description": "PORK BELLY KG",
+    "descriptionKhmer": "សាច់ជ្រូកបីជាន់ (គីឡូ)",
+    "category": "meat",
+    "subcategory": "pork"
+  },
+  {
+    "barcode": "44466",
+    "itemCode": "00010621",
+    "description": "PORK HAM KG",
+    "descriptionKhmer": "សាច់ជ្រូកផាក់ (គីឡូ)",
+    "category": "meat",
+    "subcategory": "pork"
+  },
+  {
+    "barcode": "44468",
+    "itemCode": "00010623",
+    "description": "PORK LOIN STEAK KG",
+    "descriptionKhmer": "សាច់ជ្រូកចង្កេះ (គីឡូ)",
+    "category": "meat",
+    "subcategory": "pork"
+  },
+  {
+    "barcode": "52012",
+    "itemCode": "00010692",
+    "description": "FISH GIANT SNAKE-HEAD KG",
+    "descriptionKhmer": "ត្រីរ៉ស់ (គីឡូ)",
+    "category": "meat",
+    "subcategory": "fish"
+  },
+  {
+    "barcode": "52037",
+    "itemCode": "00010698",
+    "description": "PRAWN RIVER 15PC KG",
+    "descriptionKhmer": "បង្គាធម្មជាតិ (គីឡូ)",
+    "category": "meat",
+    "subcategory": "seafood"
+  },
+  {
+    "barcode": "44052",
+    "itemCode": "00010521",
+    "description": "FISH ANDENG KG",
+    "descriptionKhmer": "ត្រីអណ្ដែង (គីឡូ)",
+    "category": "meat",
+    "subcategory": "fish"
+  },
+  {
+    "barcode": "44049",
+    "itemCode": "00010519",
+    "description": "FISH-BONDOL OMPOV",
+    "descriptionKhmer": "ត្រីបណ្ដូលអំពៅ",
+    "category": "meat",
+    "subcategory": "fish"
+  },
+  {
+    "barcode": "44050",
+    "itemCode": "00010520",
+    "description": "FISH-CHANGVA MOUL",
+    "descriptionKhmer": "ត្រីឆ្កាំងមួល",
+    "category": "meat",
+    "subcategory": "fish"
+  },
+  {
+    "barcode": "44044",
+    "itemCode": "00010514",
+    "description": "FISH-CHHALANG",
+    "descriptionKhmer": "ត្រីឆ្លាំង",
+    "category": "meat",
+    "subcategory": "fish"
+  },
+  {
+    "barcode": "44045",
+    "itemCode": "00010515",
+    "description": "FISH CHHIPIN KG",
+    "descriptionKhmer": "ត្រីឈ្ពិន",
+    "category": "meat",
+    "subcategory": "fish"
+  },
+  {
+    "barcode": "44048",
+    "itemCode": "00010518",
+    "description": "FISH-CHHLONH",
+    "descriptionKhmer": "ត្រីឆ្លុញ",
+    "category": "meat",
+    "subcategory": "fish"
+  },
+  {
+    "barcode": "44041",
+    "itemCode": "00010511",
+    "description": "FISH-KAHER",
+    "descriptionKhmer": "ត្រីកាហើ",
+    "category": "meat",
+    "subcategory": "fish"
+  },
+  {
+    "barcode": "44043",
+    "itemCode": "00010513",
+    "description": "FISH KES KG",
+    "descriptionKhmer": "ត្រីកេស (គីឡូ)",
+    "category": "meat",
+    "subcategory": "fish"
+  },
+  {
+    "barcode": "44046",
+    "itemCode": "00010516",
+    "description": "FISH MUD KG",
+    "descriptionKhmer": "ត្រីភក់",
+    "category": "meat",
+    "subcategory": "fish"
+  },
+  {
+    "barcode": "44047",
+    "itemCode": "00010517",
+    "description": "FISH-POUR",
+    "descriptionKhmer": "ត្រីពោរ",
+    "category": "meat",
+    "subcategory": "fish"
+  },
+  {
+    "barcode": "44055",
+    "itemCode": "00010523",
+    "description": "FISH DEAP KG",
+    "descriptionKhmer": "ត្រីដៀប (គីឡូ)",
+    "category": "meat",
+    "subcategory": "fish"
+  },
+  {
+    "barcode": "44100",
+    "itemCode": "00010525",
+    "description": "FISH EGG KG",
+    "descriptionKhmer": "ពងត្រី (គីឡូ)",
+    "category": "meat",
+    "subcategory": "fish"
+  },
+  {
+    "barcode": "52038",
+    "itemCode": "00010699",
+    "description": "FISH-KAN CHOZ (KG)",
+    "descriptionKhmer": "ត្រីកញ្ចុះ (គីឡូ)",
+    "category": "meat",
+    "subcategory": "fish"
+  },
+  {
+    "barcode": "52076",
+    "itemCode": "00010700",
+    "description": "FISH-KONTHOR HAVE EGG 7-10PCS (KG)",
+    "descriptionKhmer": "ត្រីកន្ធរមានពង 7-10ក្បាល (គីឡូ)",
+    "category": "meat",
+    "subcategory": "fish"
+  },
+  {
+    "barcode": "52077",
+    "itemCode": "00010701",
+    "description": "FISH-REAL 15-20PCS (KG)",
+    "descriptionKhmer": "ត្រីរៀល 15-20ក្បាល (គីឡូ)",
+    "category": "meat",
+    "subcategory": "fish"
+  },
+  {
+    "barcode": "52086",
+    "itemCode": "00010704",
+    "description": "FISH-SLIK ROEUSRY (KG)",
+    "descriptionKhmer": "ត្រីស្លឹកឫស្សី (គីឡូ)",
+    "category": "meat",
+    "subcategory": "fish"
+  },
+  {
+    "barcode": "52087",
+    "itemCode": "00010705",
+    "description": "FISH-PRA (KG)",
+    "descriptionKhmer": "ត្រីប្រា (គីឡូ)",
+    "category": "meat",
+    "subcategory": "fish"
+  },
+  {
+    "barcode": "52132",
+    "itemCode": "00011867",
+    "description": "FISH SORNDAI SIZE (2-3KG) KG-MD",
+    "descriptionKhmer": "ត្រីសណ្ដាយទំហំ (2-3គីឡូ) គីឡូ-MD",
+    "category": "meat",
+    "subcategory": "fish"
+  },
+  {
+    "barcode": "44054",
+    "itemCode": "00010522",
+    "description": "FISH TILAPYA (RED) KG",
+    "descriptionKhmer": "ត្រីទីឡាព្យា (ក្រហម) គីឡូ",
+    "category": "meat",
+    "subcategory": "fish"
+  },
+  {
+    "barcode": "44390",
+    "itemCode": "00010567",
+    "description": "FISH TILAPYA (RED) RTC KG",
+    "descriptionKhmer": "ត្រីទីឡាព្យា (ក្រហម) RTC គីឡូ",
+    "category": "meat",
+    "subcategory": "fish"
+  },
+  {
+    "barcode": "52036",
+    "itemCode": "00010697",
+    "description": "FISH TILAPYA (BLACK)-KG",
+    "descriptionKhmer": "ត្រីទីឡាព្យា (ខ្មៅ)-គីឡូ",
+    "category": "meat",
+    "subcategory": "fish"
+  },
+  {
+    "barcode": "44042",
+    "itemCode": "00010512",
+    "description": "FISH-KAMORM",
+    "descriptionKhmer": "ត្រីកាម៉ម",
+    "category": "meat",
+    "subcategory": "fish"
+  },
+  {
+    "barcode": "52017",
+    "itemCode": "00010693",
+    "description": "FISH BALL MEAT KG",
+    "descriptionKhmer": "ប្រហិតត្រី (គីឡូ)",
+    "category": "meat",
+    "subcategory": "fish"
+  },
+  {
+    "barcode": "44289",
+    "itemCode": "00010545",
+    "description": "FROG MEAT SKINLESS KG",
+    "descriptionKhmer": "កង្កែប",
+    "category": "meat",
+    "subcategory": "other_meat"
+  },
+  {
+    "barcode": "32076",
+    "itemCode": "00011925",
+    "description": "ENVY APPLE SIZE 30 1XTS",
+    "descriptionKhmer": "ផ្លែប៉ោម ENVY ទំហំ 30 1XTS",
+    "category": "fruit",
+    "subcategory": "apple"
+  },
+  {
+    "barcode": "38063",
+    "itemCode": "00012417",
+    "description": "ENVY APPLE SIZE 24 1X2'S",
+    "descriptionKhmer": "ផ្លែប៉ោម ENVY ទំហំ 24 1X2'S",
+    "category": "fruit",
+    "subcategory": "apple"
+  },
+  {
+    "barcode": "62558",
+    "itemCode": "00012494",
+    "description": "ENVY APPLE SIZE 80 1X4'S",
+    "descriptionKhmer": "ផ្លែប៉ោម ENVY ទំហំ 80 1X4'S",
+    "category": "fruit",
+    "subcategory": "apple"
+  },
+  {
+    "barcode": "66318",
+    "itemCode": "00013473",
+    "description": "FUJI PRC APPLE 100 KG",
+    "descriptionKhmer": "ផ្លែប៉ោម FUJI PRC 100 គីឡូ",
+    "category": "fruit",
+    "subcategory": "apple"
+  },
+  {
+    "barcode": "38047",
+    "itemCode": "00010473",
+    "description": "FUJI APPLE NZ SIZE 100 KG",
+    "descriptionKhmer": "ផ្លែប៉ោម FUJI NZ 100 គីឡូ",
+    "category": "fruit",
+    "subcategory": "apple"
+  },
+  {
+    "barcode": "68423",
+    "itemCode": "00013909",
+    "description": "GRANNY SMITH APPLE SIZE 120 1X1'S",
+    "descriptionKhmer": "ផ្លែប៉ោម GRANNY SMITH ទំហំ 120 1X1'S",
+    "category": "fruit",
+    "subcategory": "apple"
+  },
+  {
+    "barcode": "32004",
+    "itemCode": "00011391",
+    "description": "GRANNY SMITH APPLE SIZE 120 1X6'S",
+    "descriptionKhmer": "ផ្លែប៉ោម GRANNY SMITH ទំហំ 120 1X6'S",
+    "category": "fruit",
+    "subcategory": "apple"
+  },
+  {
+    "barcode": "38069",
+    "itemCode": "00012312",
+    "description": "JAZZ APPLE SIZE 120 KG",
+    "descriptionKhmer": "ផ្លែប៉ោម JAZZ ទំហំ 120 គីឡូ",
+    "category": "fruit",
+    "subcategory": "apple"
+  },
+  {
+    "barcode": "38066",
+    "itemCode": "00010478",
+    "description": "QUEEN APPLE SIZE 90 KG",
+    "descriptionKhmer": "ផ្លែប៉ោម QUEEN ទំហំ 90 គីឡូ",
+    "category": "fruit",
+    "subcategory": "apple"
+  },
+  {
+    "barcode": "38064",
+    "itemCode": "00012313",
+    "description": "RED DELICIOUS APPLE SIZE 113 KG",
+    "descriptionKhmer": "ផ្លែប៉ោម RED DELICIOUS ទំហំ 113 គីឡូ",
+    "category": "fruit",
+    "subcategory": "apple"
+  },
+  {
+    "barcode": "62485",
+    "itemCode": "00011041",
+    "description": "GALA APPLE SIZE 120 KG",
+    "descriptionKhmer": "ផ្លែប៉ោម GALA ទំហំ 120 គីឡូ",
+    "category": "fruit",
+    "subcategory": "apple"
+  },
+  {
+    "barcode": "62439",
+    "itemCode": "00011033",
+    "description": "BLUEBERRY 1X250G",
+    "descriptionKhmer": "ប្លូបឺរី 1X250G",
+    "category": "fruit",
+    "subcategory": "berry"
+  },
+  {
+    "barcode": "35002",
+    "itemCode": "00011875",
+    "description": "JUMBO BLUEBERRY PERU 1X200G",
+    "descriptionKhmer": "ប្លូបឺរី JUMBO PERU 1X200G",
+    "category": "fruit",
+    "subcategory": "berry"
+  },
+  {
+    "barcode": "66386",
+    "itemCode": "00013570",
+    "description": "CHERRY US SIZE 9.5 1X250G",
+    "descriptionKhmer": "ផ្លែឆឺរី US ទំហំ 9.5 1X250G",
+    "category": "fruit",
+    "subcategory": "berry"
+  },
+  {
+    "barcode": "38014",
+    "itemCode": "00011903",
+    "description": "CHERRY TURKEY 1X250G",
+    "descriptionKhmer": "ផ្លែឆឺរី TURKEY 1X250G",
+    "category": "fruit",
+    "subcategory": "berry"
+  },
+  {
+    "barcode": "38015",
+    "itemCode": "00011910",
+    "description": "STRAWBERRY KOREA 1X500G",
+    "descriptionKhmer": "ផ្លែស្ត្របឺរី KOREA 1X500G",
+    "category": "fruit",
+    "subcategory": "berry"
+  },
+  {
+    "barcode": "69360",
+    "itemCode": "00014412",
+    "description": "STRAWBERRY USA 1X454G",
+    "descriptionKhmer": "ផ្លែស្ត្របឺរី USA 1X454G",
+    "category": "fruit",
+    "subcategory": "berry"
+  },
+  {
+    "barcode": "62012",
+    "itemCode": "00011920",
+    "description": "STRAWBERRY KOREA 1X500G",
+    "descriptionKhmer": "ផ្លែស្ត្របឺរី KOREA 1X500G",
+    "category": "fruit",
+    "subcategory": "berry"
+  },
+  {
+    "barcode": "38043",
+    "itemCode": "00012305",
+    "description": "GRAPEFRUIT PRC SIZE 40 UNIT",
+    "descriptionKhmer": "ក្រូចថ្លុង PRC ទំហំ 40 ផ្លែ",
+    "category": "fruit",
+    "subcategory": "citrus"
+  },
+  {
+    "barcode": "32013",
+    "itemCode": "00011882",
+    "description": "MANDARIN AUS SIZE 56-KG",
+    "descriptionKhmer": "ក្រូចឃ្វិច AUS ទំហំ 56-គីឡូ",
+    "category": "fruit",
+    "subcategory": "citrus"
+  },
+  {
+    "barcode": "62179",
+    "itemCode": "00010995",
+    "description": "MANDARIN EGYPT SIZE 60 KG",
+    "descriptionKhmer": "ក្រូចឃ្វិច EGYPT ទំហំ 60 គីឡូ",
+    "category": "fruit",
+    "subcategory": "citrus"
+  },
+  {
+    "barcode": "62521",
+    "itemCode": "00011051",
+    "description": "WO PARROT MANDARIN SIZE L KG",
+    "descriptionKhmer": "ក្រូចឃ្វិច WO PARROT ទំហំ L គីឡូ",
+    "category": "fruit",
+    "subcategory": "citrus"
+  },
+  {
+    "barcode": "39007",
+    "itemCode": "00011886",
+    "description": "NAVEL ORANGE SIZE 64 KG",
+    "descriptionKhmer": "ក្រូច NAVEL ទំហំ 64 គីឡូ",
+    "category": "fruit",
+    "subcategory": "citrus"
+  },
+  {
+    "barcode": "62535",
+    "itemCode": "00011916",
+    "description": "SWEET TAMARIND-BOX",
+    "descriptionKhmer": "អំពិលផ្អែម-ប្រអប់",
+    "category": "fruit",
+    "subcategory": "other_fruit"
+  },
+  {
+    "barcode": "64553",
+    "itemCode": "00012393",
+    "description": "SWEET TAMARIND-TH 1000G",
+    "descriptionKhmer": "អំពិលផ្អែម-ថៃ 1000ក្រាម",
+    "category": "fruit",
+    "subcategory": "other_fruit"
+  },
+  {
+    "barcode": "62811",
+    "itemCode": "00011074",
+    "description": "BLACK GRAPE SEEDLESS AUS KG",
+    "descriptionKhmer": "ទំពាំងបាយជូរខ្មៅគ្មានគ្រាប់ AUS គីឡូ",
+    "category": "fruit",
+    "subcategory": "grape"
+  },
+  {
+    "barcode": "64554",
+    "itemCode": "00012003",
+    "description": "GREEN GRAPE SEEDLESS AUS KG",
+    "descriptionKhmer": "ទំពាំងបាយជូបៃតងគ្មានគ្រាប់ AUS គីឡូ",
+    "category": "fruit",
+    "subcategory": "grape"
+  },
+  {
+    "barcode": "67001",
+    "itemCode": "00013723",
+    "description": "PREMIUM GREEN SHINE MUSCAT PRC 1X300G",
+    "descriptionKhmer": "ទំពាំងបាយជូបៃតង PREMIUM SHINE MUSCAT PRC 1X300G",
+    "category": "other",
+    "subcategory": "other"
+  },
+  {
+    "barcode": "69425",
+    "itemCode": "00014517",
+    "description": "CANDY GRAPE CANDY SNAPS USA 1X500G",
+    "descriptionKhmer": "ទំពាំងបាយជូរ CANDY SNAPS USA 1X500G",
+    "category": "fruit",
+    "subcategory": "grape"
+  },
+  {
+    "barcode": "65826",
+    "itemCode": "00013000",
+    "description": "RED GRAPE PRC KG",
+    "descriptionKhmer": "ទំពាំងបាយជូក្រហម PRC គីឡូ",
+    "category": "fruit",
+    "subcategory": "grape"
+  },
+  {
+    "barcode": "38020",
+    "itemCode": "00011464",
+    "description": "RED FRAGRANT PEAR KG",
+    "descriptionKhmer": "ផ្លែពែរក្រហមក្រអូប គីឡូ",
+    "category": "fruit",
+    "subcategory": "other_fruit"
+  },
+  {
+    "barcode": "24011",
+    "itemCode": "00012022",
+    "description": "FRAGRANT PEAR PRC KG",
+    "descriptionKhmer": "ផ្លែពែរក្រអូប PRC គីឡូ",
+    "category": "fruit",
+    "subcategory": "other_fruit"
+  },
+  {
+    "barcode": "38032",
+    "itemCode": "00011938",
+    "description": "KOREAN SINGO PEAR 1X2'S",
+    "descriptionKhmer": "ផ្លែពែរ KOREAN SINGO 1X2'S",
+    "category": "fruit",
+    "subcategory": "other_fruit"
+  },
+  {
+    "barcode": "38035",
+    "itemCode": "00011957",
+    "description": "ZESPRI GOLD KIWI SIZE 33 1X4'S",
+    "descriptionKhmer": "គីវី ZESPRI GOLD ទំហំ 33 1X4'S",
+    "category": "fruit",
+    "subcategory": "other_fruit"
+  },
+  {
+    "barcode": "62021",
+    "itemCode": "00011993",
+    "description": "ZESPRI GREEN KIWI SIZE 33 1X4'S",
+    "descriptionKhmer": "គីវី ZESPRI GREEN ទំហំ 33 1X4'S",
+    "category": "fruit",
+    "subcategory": "other_fruit"
+  },
+  {
+    "barcode": "69430",
+    "itemCode": "00014556",
+    "description": "GOLD KIWI 5'S -CH",
+    "descriptionKhmer": "គីវី GOLD 5'S -CH",
+    "category": "fruit",
+    "subcategory": "other_fruit"
+  },
+  {
+    "barcode": "33001",
+    "itemCode": "00010451",
+    "description": "SALAK INDONESIA-KG",
+    "descriptionKhmer": "ផ្លែសាឡាក់ INDONESIA-គីឡូ",
+    "category": "other",
+    "subcategory": "other"
+  },
+  {
+    "barcode": "32021",
+    "itemCode": "00010905",
+    "description": "LEMON YELLOW 1PCS",
+    "descriptionKhmer": "ក្រូចឆ្មារលឿង 1ផ្លែ",
+    "category": "fruit",
+    "subcategory": "citrus"
+  },
+  {
+    "barcode": "52483",
+    "itemCode": "00010944",
+    "description": "SALMON HEAD KG",
+    "descriptionKhmer": "ក្បាលត្រីសាលម៉ុន គីឡូ",
+    "category": "meat",
+    "subcategory": "salmon"
+  },
+  {
+    "barcode": "52484",
+    "itemCode": "00010945",
+    "description": "SALMON BONE KG",
+    "descriptionKhmer": "ឆ្អឹងត្រីសាលម៉ុន គីឡូ",
+    "category": "meat",
+    "subcategory": "salmon"
+  },
+  {
+    "barcode": "90357",
+    "itemCode": "00011553",
+    "description": "SALMON BELLY KG",
+    "descriptionKhmer": "ខ្លាញ់ត្រីសាលម៉ុន គីឡូ",
+    "category": "meat",
+    "subcategory": "salmon"
+  },
+  {
+    "barcode": "44414",
+    "itemCode": "00010577",
+    "description": "FRESH SALMON FILLET SKIN ON-KG",
+    "descriptionKhmer": "សាច់ត្រីសាលម៉ុនស្រស់ គីឡូ",
+    "category": "meat",
+    "subcategory": "salmon"
+  },
+  {
+    "barcode": "44411",
+    "itemCode": "00014624",
+    "description": "FRESH ATLANTIC SALMON FILLET SKIN ON-KG",
+    "descriptionKhmer": "សាច់ត្រីសាលម៉ុន ATLANTIC ស្រស់ គីឡូ",
+    "category": "meat",
+    "subcategory": "salmon"
+  },
+  {
+    "barcode": "44079",
+    "itemCode": "00010524",
+    "description": "SQUID-WHITE-KG",
+    "descriptionKhmer": "មឹកស (គីឡូ)",
+    "category": "meat",
+    "subcategory": "seafood"
+  },
+  {
+    "barcode": "44166",
+    "itemCode": "00010533",
+    "description": "SQUID-KG",
+    "descriptionKhmer": "មឹក (គីឡូ)",
+    "category": "meat",
+    "subcategory": "seafood"
+  },
+  {
+    "barcode": "44167",
+    "itemCode": "00010534",
+    "description": "WHITE-SHRIMP-KG",
+    "descriptionKhmer": "បង្គាស (គីឡូ)",
+    "category": "meat",
+    "subcategory": "seafood"
+  },
+  {
+    "barcode": "52023",
+    "itemCode": "00010695",
+    "description": "TIGER SHRIMP 25-35PC-KG",
+    "descriptionKhmer": "បង្គាខ្លា 25-35ក្បាល គីឡូ",
+    "category": "meat",
+    "subcategory": "seafood"
+  },
+  {
+    "barcode": "44379",
+    "itemCode": "00010566",
+    "description": "DUCK FEET BONELESS KG",
+    "descriptionKhmer": "ជើងទាគ្មានឆ្អឹង គីឡូ",
+    "category": "meat",
+    "subcategory": "poultry"
+  },
+  {
+    "barcode": "31001",
+    "itemCode": "00011885",
+    "description": "RED WATERMELON 2KG UPPER 1X1'S",
+    "descriptionKhmer": "ឪឡឹកក្រហម 2គីឡូឡើង 1X1ផ្លែ",
+    "category": "fruit",
+    "subcategory": "melon"
+  },
+  {
+    "barcode": "37004",
+    "itemCode": "00011919",
+    "description": "YELLOW WATERMELON 2KG UPPER 1X1'S",
+    "descriptionKhmer": "ឪឡឹកលឿង 2គីឡូឡើង 1X1ផ្លែ",
+    "category": "fruit",
+    "subcategory": "melon"
+  },
+  {
+    "barcode": "62225",
+    "itemCode": "00012056",
+    "description": "RED WATERMELON -KH",
+    "descriptionKhmer": "ឪឡឹកក្រហម -ខ្មែរ",
+    "category": "fruit",
+    "subcategory": "melon"
+  },
+  {
+    "barcode": "32016",
+    "itemCode": "00010440",
+    "description": "YELLOW HONEY DEW-KG",
+    "descriptionKhmer": "ត្រសក់ផ្អែមលឿង-គីឡូ",
+    "category": "fruit",
+    "subcategory": "melon"
+  },
+  {
+    "barcode": "88406094",
+    "itemCode": "10020538",
+    "description": "VEGETARIAN SALT WITH CHILLI",
+    "descriptionKhmer": "អំបិលបន្លែ",
+    "category": "other",
+    "subcategory": "other"
+  },
+  {
+    "barcode": "88406095",
+    "itemCode": "10020539",
+    "description": "REGULAR SALT",
+    "descriptionKhmer": "អំបិលធម្មតា",
+    "category": "other",
+    "subcategory": "other"
+  },
+  {
+    "barcode": "88406096",
+    "itemCode": "10020540",
+    "description": "REGULAR SALT WITH CHILI",
+    "descriptionKhmer": "អំបិលធម្មតាជាមួយម្ទេស",
+    "category": "vegetable",
+    "subcategory": "nightshade"
+  },
+  {
+    "barcode": "88406097",
+    "itemCode": "10020541",
+    "description": "SALT CHILLI AND SHRIMP CLASS 2",
+    "descriptionKhmer": "អំបិលម្ទេសនិងបង្គា ថ្នាក់ទី2",
+    "category": "meat",
+    "subcategory": "seafood"
+  },
+  {
+    "barcode": "69412",
+    "itemCode": "00014500",
+    "description": "AVOCADO 034 1XKG",
+    "descriptionKhmer": "ផ្លែបឺរ 034 1Xគីឡូ",
+    "category": "fruit",
+    "subcategory": "other_fruit"
+  },
+  {
+    "barcode": "62583",
+    "itemCode": "00012430",
+    "description": "RED SEEDLESS WATERMELON 2.4 KG UPPER 1X1'S",
+    "descriptionKhmer": "ឪឡឹកក្រហមគ្មានគ្រាប់ 2.4 គីឡូឡើង 1X1ផ្លែ",
+    "category": "fruit",
+    "subcategory": "melon"
+  },
+  {
+    "barcode": "64636",
+    "itemCode": "00013015",
+    "description": "SILVER PUMPKIN (250G - 300G)",
+    "descriptionKhmer": "ល្ពៅប្រាក់ (250ក្រាម-300ក្រាម)",
+    "category": "vegetable",
+    "subcategory": "squash"
+  },
+  {
+    "barcode": "24782",
+    "itemCode": "00010310",
+    "description": "TOMATO BEEF-KG",
+    "descriptionKhmer": "ប៉េងប៉ោះគោ-គីឡូ",
+    "category": "vegetable",
+    "subcategory": "nightshade"
+  },
+  {
+    "barcode": "63080",
+    "itemCode": "00012686",
+    "description": "GOLDEN BERRY PACK",
+    "descriptionKhmer": "ផ្លែបឺរីមាស កញ្ចប់",
+    "category": "other",
+    "subcategory": "other"
+  },
+  {
+    "barcode": "23029",
+    "itemCode": "00010195",
+    "description": "BROCCOLI BABY-KG",
+    "descriptionKhmer": "ផ្កាខាត់ណាខៀវតូច (គីឡូ)",
+    "category": "vegetable",
+    "subcategory": "cruciferous"
+  },
+  {
+    "barcode": "23045",
+    "itemCode": "00010210",
+    "description": "BROCCOLI-KG",
+    "descriptionKhmer": "ផ្កាខាត់ណាខៀវ (គីឡូ)",
+    "category": "vegetable",
+    "subcategory": "cruciferous"
+  },
+  {
+    "barcode": "23044",
+    "itemCode": "00010209",
+    "description": "CAULIFLOWER-KG",
+    "descriptionKhmer": "ផ្កាខាត់ណាស (គីឡូ)",
+    "category": "vegetable",
+    "subcategory": "cruciferous"
+  },
+  {
+    "barcode": "23006",
+    "itemCode": "00011895",
+    "description": "SMALL CHINESE CABBAGE",
+    "descriptionKhmer": "ស្ពៃក្ដោបចិនតូច",
+    "category": "vegetable",
+    "subcategory": "leafy"
+  },
+  {
+    "barcode": "68036",
+    "itemCode": "00011453",
+    "description": "CHINESE BOK CHOY 1XKG",
+    "descriptionKhmer": "ស្ពៃតឿចិន 1Xគីឡូ",
+    "category": "vegetable",
+    "subcategory": "leafy"
+  },
+  {
+    "barcode": "62574",
+    "itemCode": "00011061",
+    "description": "HONG KONG KAILAN KG",
+    "descriptionKhmer": "កៃឡានហុងកុង គីឡូ",
+    "category": "other",
+    "subcategory": "other"
+  },
+  {
+    "barcode": "23036",
+    "itemCode": "00010202",
+    "description": "PARSTLEY",
+    "descriptionKhmer": "ជីវ៉ាន់ស៊ុយ",
+    "category": "other",
+    "subcategory": "other"
+  },
+  {
+    "barcode": "23033",
+    "itemCode": "00010199",
+    "description": "SPINACH-KG",
+    "descriptionKhmer": "ស្ពៃខ្មៅ (គីឡូ)",
+    "category": "vegetable",
+    "subcategory": "leafy"
+  },
+  {
+    "barcode": "23057",
+    "itemCode": "00010218",
+    "description": "MUSHROOM APRECATE-KG",
+    "descriptionKhmer": "ផ្សិតអូស្រ្តាលី (គីឡូ)",
+    "category": "vegetable",
+    "subcategory": "mushroom"
+  },
+  {
+    "barcode": "23115",
+    "itemCode": "00010241",
+    "description": "MUSHROOM OYSTER SMALL KG",
+    "descriptionKhmer": "ផ្សិតចំបើងតូច គីឡូ",
+    "category": "vegetable",
+    "subcategory": "mushroom"
+  },
+  {
+    "barcode": "23004",
+    "itemCode": "00011893",
+    "description": "CRAB MUSHROOM 150G",
+    "descriptionKhmer": "ផ្សិតក្ដាម 150ក្រាម",
+    "category": "meat",
+    "subcategory": "seafood"
+  },
+  {
+    "barcode": "23001",
+    "itemCode": "00011890",
+    "description": "ENOKI MUSHROOM 200G",
+    "descriptionKhmer": "ផ្សិតម្ជុល 200ក្រាម",
+    "category": "vegetable",
+    "subcategory": "mushroom"
+  },
+  {
+    "barcode": "23003",
+    "itemCode": "00011892",
+    "description": "BEECH MUSHROOM 150G",
+    "descriptionKhmer": "ផ្សិតប៊ីច 150ក្រាម",
+    "category": "vegetable",
+    "subcategory": "mushroom"
+  },
+  {
+    "barcode": "23005",
+    "itemCode": "00011894",
+    "description": "SITAKE MUSHROOM 200G",
+    "descriptionKhmer": "ផ្សិតស៊ីតាកេ 200ក្រាម",
+    "category": "vegetable",
+    "subcategory": "mushroom"
+  },
+  {
+    "barcode": "23002",
+    "itemCode": "00011891",
+    "description": "SMALL WHITE MUSHROOM 150G",
+    "descriptionKhmer": "ផ្សិតសតូច 150ក្រាម",
+    "category": "vegetable",
+    "subcategory": "mushroom"
+  },
+  {
+    "barcode": "23024",
+    "itemCode": "00010190",
+    "description": "BEET ROOT-KG",
+    "descriptionKhmer": "មើមប៊ីត (គីឡូ)",
+    "category": "other",
+    "subcategory": "other"
+  },
+  {
+    "barcode": "23027",
+    "itemCode": "00010193",
+    "description": "BABY CARROT-KG",
+    "descriptionKhmer": "ការ៉ុតតូច (គីឡូ)",
+    "category": "vegetable",
+    "subcategory": "root"
+  },
+  {
+    "barcode": "23023",
+    "itemCode": "00010189",
+    "description": "LOTUS ROOT-KG",
+    "descriptionKhmer": "ឫសឈូក (គីឡូ)",
+    "category": "other",
+    "subcategory": "other"
+  },
+  {
+    "barcode": "23042",
+    "itemCode": "00010207",
+    "description": "ICEBERG-KG",
+    "descriptionKhmer": "សាឡាត់ ICEBERG (គីឡូ)",
+    "category": "other",
+    "subcategory": "other"
+  },
+  {
+    "barcode": "23043",
+    "itemCode": "00010208",
+    "description": "LETTUCE RADISCHIO",
+    "descriptionKhmer": "សាឡាត់ RADISCHIO",
+    "category": "vegetable",
+    "subcategory": "leafy"
+  },
+  {
+    "barcode": "65803",
+    "itemCode": "00011295",
+    "description": "ITALY SALAD KG",
+    "descriptionKhmer": "សាឡាត់ ITALY គីឡូ",
+    "category": "other",
+    "subcategory": "other"
+  },
+  {
+    "barcode": "66191",
+    "itemCode": "00011336",
+    "description": "YOUMAI LETTUCE KG",
+    "descriptionKhmer": "ស្ពៃ YOUMAI គីឡូ",
+    "category": "vegetable",
+    "subcategory": "leafy"
+  },
+  {
+    "barcode": "23114",
+    "itemCode": "00010240",
+    "description": "SALAD ROMAINE-CH(KG)",
+    "descriptionKhmer": "សាឡាត់ ROMAINE-ចិន (គីឡូ)",
+    "category": "other",
+    "subcategory": "other"
+  },
+  {
+    "barcode": "23083",
+    "itemCode": "00010234",
+    "description": "SOY BEANS",
+    "descriptionKhmer": "សណ្ដែកសៀង",
+    "category": "vegetable",
+    "subcategory": "legume"
+  },
+  {
+    "barcode": "23008",
+    "itemCode": "00010174",
+    "description": "SHOW PEAS-KG",
+    "descriptionKhmer": "សណ្ដែកបារាំង (គីឡូ)",
+    "category": "vegetable",
+    "subcategory": "legume"
+  },
+  {
+    "barcode": "23009",
+    "itemCode": "00010175",
+    "description": "SWEET PEAS-KG",
+    "descriptionKhmer": "សណ្ដែកផ្អែម (គីឡូ)",
+    "category": "vegetable",
+    "subcategory": "legume"
+  },
+  {
+    "barcode": "37001",
+    "itemCode": "00010481",
+    "description": "WHITE DRAGON FRUIT KG",
+    "descriptionKhmer": "ផ្លែស្រកានាគស (គីឡូ)",
+    "category": "fruit",
+    "subcategory": "tropical"
+  },
+  {
+    "barcode": "37002",
+    "itemCode": "00010482",
+    "description": "PURPLE DRAGON FRUIT KG",
+    "descriptionKhmer": "ផ្លែស្រកានាគស្វាយ (គីឡូ)",
+    "category": "fruit",
+    "subcategory": "tropical"
+  },
+  {
+    "barcode": "62229",
+    "itemCode": "00011001",
+    "description": "YELLOW DRAGON FRUIT KG",
+    "descriptionKhmer": "ផ្លែស្រកានាគលឿង គីឡូ",
+    "category": "fruit",
+    "subcategory": "tropical"
+  },
+  {
+    "barcode": "32017",
+    "itemCode": "00010441",
+    "description": "GREEN HONEY DEW KG",
+    "descriptionKhmer": "ត្រសក់ផ្អែមបៃតង (គីឡូ)",
+    "category": "fruit",
+    "subcategory": "melon"
+  },
+  {
+    "barcode": "32063",
+    "itemCode": "00010444",
+    "description": "GREEN HONEY DEW KG",
+    "descriptionKhmer": "ត្រសក់ផ្អែមបៃតង (គីឡូ)",
+    "category": "fruit",
+    "subcategory": "melon"
+  },
+  {
+    "barcode": "32064",
+    "itemCode": "00010445",
+    "description": "WHITE HONEY DEW KG",
+    "descriptionKhmer": "ត្រសក់ផ្អែមស (គីឡូ)",
+    "category": "fruit",
+    "subcategory": "melon"
+  },
+  {
+    "barcode": "32018",
+    "itemCode": "00014150",
+    "description": "WHITE HONEY DEW KG",
+    "descriptionKhmer": "ត្រសក់ផ្អែមស (គីឡូ)",
+    "category": "fruit",
+    "subcategory": "melon"
+  },
+  {
+    "barcode": "24033",
+    "itemCode": "00010265",
+    "description": "CABBAGE-MONDULKIRI-KG",
+    "descriptionKhmer": "ស្ពៃក្ដោបមណ្ឌលគិរី (គីឡូ)",
+    "category": "vegetable",
+    "subcategory": "leafy"
+  },
+  {
+    "barcode": "24035",
+    "itemCode": "00010267",
+    "description": "CN CABBAGE-MONDULKIRI-KG",
+    "descriptionKhmer": "ស្ពៃក្ដោបចិនមណ្ឌលគិរី (គីឡូ)",
+    "category": "vegetable",
+    "subcategory": "leafy"
+  },
+  {
+    "barcode": "68064",
+    "itemCode": "00013843",
+    "description": "SPRING ONION 1X100G",
+    "descriptionKhmer": "ខ្ទឹមបារាំងបៃតង 1X100ក្រាម",
+    "category": "vegetable",
+    "subcategory": "root"
+  },
+  {
+    "barcode": "23070",
+    "itemCode": "00010201",
+    "description": "BAK CHOY-KG",
+    "descriptionKhmer": "ស្ពៃតឿ (គីឡូ)",
+    "category": "vegetable",
+    "subcategory": "leafy"
+  },
+  {
+    "barcode": "23035",
+    "itemCode": "00012228",
+    "description": "BAK CHOY250G",
+    "descriptionKhmer": "ស្ពៃតឿ 250ក្រាម",
+    "category": "vegetable",
+    "subcategory": "leafy"
+  },
+  {
+    "barcode": "24870",
+    "itemCode": "00013964",
+    "description": "CHIVE LEAF 1X100G",
+    "descriptionKhmer": "ស្លឹកខ្ទឹម 1X100ក្រាម",
+    "category": "other",
+    "subcategory": "other"
+  },
+  {
+    "barcode": "68154",
+    "itemCode": "00013965",
+    "description": "CHIVE FLOWER 1X100G",
+    "descriptionKhmer": "ផ្កាខ្ទឹម 1X100ក្រាម",
+    "category": "other",
+    "subcategory": "other"
+  },
+  {
+    "barcode": "24446",
+    "itemCode": "00010280",
+    "description": "CHOY SUM-KG",
+    "descriptionKhmer": "ឆៃថាវ (គីឡូ)",
+    "category": "vegetable",
+    "subcategory": "leafy"
+  },
+  {
+    "barcode": "24872",
+    "itemCode": "00012230",
+    "description": "GREEN MUSTARD 250G",
+    "descriptionKhmer": "ស្ពៃខៀវ 250ក្រាម",
+    "category": "other",
+    "subcategory": "other"
+  },
+  {
+    "barcode": "24873",
+    "itemCode": "00012231",
+    "description": "WATER MORNING GLORY 250G",
+    "descriptionKhmer": "ត្រកួន 250ក្រាម",
+    "category": "other",
+    "subcategory": "other"
+  },
+  {
+    "barcode": "24438",
+    "itemCode": "00010273",
+    "description": "KALE-KG",
+    "descriptionKhmer": "ខាត់ណា (គីឡូ)",
+    "category": "vegetable",
+    "subcategory": "leafy"
+  },
+  {
+    "barcode": "23100",
+    "itemCode": "00010239",
+    "description": "LEMON GRASS-KG",
+    "descriptionKhmer": "គល់ស្លឹកគ្រៃ (គីឡូ)",
+    "category": "fruit",
+    "subcategory": "citrus"
+  },
+  {
+    "barcode": "24871",
+    "itemCode": "00012229",
+    "description": "CABBAGE CURLY 250G",
+    "descriptionKhmer": "ស្ពៃក្ដោបអង្គារ៍ 250ក្រាម",
+    "category": "vegetable",
+    "subcategory": "leafy"
+  },
+  {
+    "barcode": "24874",
+    "itemCode": "00012232",
+    "description": "LOCAL LETTUCE 250G",
+    "descriptionKhmer": "សាឡាត់ខ្មែរ 250ក្រាម",
+    "category": "vegetable",
+    "subcategory": "leafy"
+  },
+  {
+    "barcode": "24764",
+    "itemCode": "00010297",
+    "description": "KANG KONG-KG",
+    "descriptionKhmer": "កាំងកុង (គីឡូ)",
+    "category": "other",
+    "subcategory": "other"
+  },
+  {
+    "barcode": "24765",
+    "itemCode": "00010298",
+    "description": "WATER MORNING GLORY-KG",
+    "descriptionKhmer": "ត្រកួន (គីឡូ)",
+    "category": "other",
+    "subcategory": "other"
+  },
+  {
+    "barcode": "24034",
+    "itemCode": "00010266",
+    "description": "CARROT-MONDULKIRI",
+    "descriptionKhmer": "ការ៉ុតមណ្ឌលគិរី",
+    "category": "vegetable",
+    "subcategory": "root"
+  },
+  {
+    "barcode": "66390",
+    "itemCode": "00011388",
+    "description": "SWEET PURPLE POTATO MDK KG",
+    "descriptionKhmer": "ដំឡូងជ្វាពណ៌ស្វាយ មណ្ឌលគិរី គីឡូ",
+    "category": "vegetable",
+    "subcategory": "root"
+  },
+  {
+    "barcode": "62015",
+    "itemCode": "00010966",
+    "description": "YAM-MONDULKIRI (JAPANESE SEED)",
+    "descriptionKhmer": "ដំឡូងជ្វាមណ្ឌលគិរី (ពូជជប៉ុន)",
+    "category": "other",
+    "subcategory": "other"
+  },
+  {
+    "barcode": "24736",
+    "itemCode": "00010290",
+    "description": "BEANFRENCH KG",
+    "descriptionKhmer": "សណ្ដែកបារាំង គីឡូ",
+    "category": "vegetable",
+    "subcategory": "legume"
+  },
+  {
+    "barcode": "24442",
+    "itemCode": "00010276",
+    "description": "BITTER MELON",
+    "descriptionKhmer": "ម្ទេស",
+    "category": "other",
+    "subcategory": "other"
+  },
+  {
+    "barcode": "23086",
+    "itemCode": "00010236",
+    "description": "CUCUMBER-KG",
+    "descriptionKhmer": "ត្រសក់ (គីឡូ)",
+    "category": "vegetable",
+    "subcategory": "squash"
+  },
+  {
+    "barcode": "68066",
+    "itemCode": "00013845",
+    "description": "GREEN PEPPER 1X100G",
+    "descriptionKhmer": "ម្ទេសប្លោកបៃតង 1X100ក្រាម",
+    "category": "vegetable",
+    "subcategory": "nightshade"
+  },
+  {
+    "barcode": "24789",
+    "itemCode": "00012109",
+    "description": "KHMER SPINACH 200G",
+    "descriptionKhmer": "ស្ពៃខ្មែរ 200ក្រាម",
+    "category": "vegetable",
+    "subcategory": "leafy"
+  },
+  {
+    "barcode": "25025",
+    "itemCode": "00012359",
+    "description": "SWEET CORN SET",
+    "descriptionKhmer": "ពោតផ្អែម កញ្ចប់",
+    "category": "vegetable",
+    "subcategory": "corn"
+  },
+  {
+    "barcode": "68065",
+    "itemCode": "00013844",
+    "description": "LEMONGRASS 1X300G",
+    "descriptionKhmer": "គល់ស្លឹកគ្រៃ 1X300ក្រាម",
+    "category": "fruit",
+    "subcategory": "citrus"
+  },
+  {
+    "barcode": "24023",
+    "itemCode": "00010258",
+    "description": "PUMPKIN SMALL",
+    "descriptionKhmer": "ល្ពៅតូច",
+    "category": "vegetable",
+    "subcategory": "squash"
+  },
+  {
+    "barcode": "68275",
+    "itemCode": "00014508",
+    "description": "RICE DUMPLING 1XKG",
+    "descriptionKhmer": "នំអង្ករ 1Xគីឡូ",
+    "category": "other",
+    "subcategory": "other"
+  },
+  {
+    "barcode": "44456",
+    "itemCode": "00014646",
+    "description": "FISH KAMONG STEAMED 1XKG",
+    "descriptionKhmer": "ត្រីកាម៉ុងចំហុយ 1Xគីឡូ",
+    "category": "meat",
+    "subcategory": "fish"
+  },
+  {
+    "barcode": "39015",
+    "itemCode": "00010492",
+    "description": "RIPE MANGO KEO KG",
+    "descriptionKhmer": "ស្វាយកែវទុំ គីឡូ",
+    "category": "fruit",
+    "subcategory": "tropical"
+  },
+  {
+    "barcode": "69473",
+    "itemCode": "00014697",
+    "description": "MANGO KEO LA MEAT 1XKG",
+    "descriptionKhmer": "ស្វាយកែវឡា 1Xគីឡូ",
+    "category": "meat",
+    "subcategory": "other_meat"
+  },
+  {
+    "barcode": "23037",
+    "itemCode": "00010203",
+    "description": "CN CABBAGE-KG",
+    "descriptionKhmer": "ស្ពៃក្ដោបចិន គីឡូ",
+    "category": "vegetable",
+    "subcategory": "leafy"
+  },
+  {
+    "barcode": "23039",
+    "itemCode": "00010204",
+    "description": "CH WHITE ROUND CABBAGE-KG",
+    "descriptionKhmer": "ស្ពៃក្ដោបមូលស គីឡូ",
+    "category": "vegetable",
+    "subcategory": "leafy"
+  },
+  {
+    "barcode": "23041",
+    "itemCode": "00010206",
+    "description": "PURPLE CABBAGE-KG",
+    "descriptionKhmer": "ស្ពៃក្ដោបស្វាយ គីឡូ",
+    "category": "vegetable",
+    "subcategory": "leafy"
+  },
+  {
+    "barcode": "24770",
+    "itemCode": "00010302",
+    "description": "TURMERIC",
+    "descriptionKhmer": "រមៀត",
+    "category": "other",
+    "subcategory": "other"
+  },
+  {
+    "barcode": "23034",
+    "itemCode": "00010200",
+    "description": "SMALL CHINESE KALE-KG",
+    "descriptionKhmer": "ខាត់ណាខ្មែរតូច គីឡូ",
+    "category": "vegetable",
+    "subcategory": "leafy"
+  },
+  {
+    "barcode": "15204",
+    "itemCode": "00010019",
+    "description": "SMALL CELERY KG",
+    "descriptionKhmer": "ខ្ទឹមស (គីឡូ)",
+    "category": "vegetable",
+    "subcategory": "other_vegetable"
+  },
+  {
+    "barcode": "23055",
+    "itemCode": "00010216",
+    "description": "LIME SEEDLESS KG",
+    "descriptionKhmer": "ក្រូចឆ្មារគ្មានគ្រាប់ (គីឡូ)",
+    "category": "other",
+    "subcategory": "other"
+  },
+  {
+    "barcode": "25031",
+    "itemCode": "00010399",
+    "description": "SANDAN SPICE KG",
+    "descriptionKhmer": "គ្រឿងទេសសណ្ដាន់ គីឡូ",
+    "category": "other",
+    "subcategory": "other"
+  },
+  {
+    "barcode": "24434",
+    "itemCode": "00010269",
+    "description": "SA OM LEAF",
+    "descriptionKhmer": "ស្លឹកអម",
+    "category": "other",
+    "subcategory": "other"
+  },
+  {
+    "barcode": "24766",
+    "itemCode": "00010299",
+    "description": "WATERLYLY",
+    "descriptionKhmer": "ផ្កាត្រកួន",
+    "category": "other",
+    "subcategory": "other"
+  },
+  {
+    "barcode": "24767",
+    "itemCode": "00010300",
+    "description": "FROG LEAF-KG",
+    "descriptionKhmer": "ស្លឹកកង្កែប (គីឡូ)",
+    "category": "meat",
+    "subcategory": "other_meat"
+  },
+  {
+    "barcode": "23053",
+    "itemCode": "00011879",
+    "description": "CORIANDERLEAVE",
+    "descriptionKhmer": "ជីនាងវង",
+    "category": "other",
+    "subcategory": "other"
+  },
+  {
+    "barcode": "25042",
+    "itemCode": "00010404",
+    "description": "GREEN GARLIC KG",
+    "descriptionKhmer": "ខ្ទឹមបារាំងបៃតង គីឡូ",
+    "category": "vegetable",
+    "subcategory": "root"
+  },
+  {
+    "barcode": "23080",
+    "itemCode": "00010232",
+    "description": "WATER CRESS-KG",
+    "descriptionKhmer": "ត្រកួនទឹក (គីឡូ)",
+    "category": "other",
+    "subcategory": "other"
+  },
+  {
+    "barcode": "24436",
+    "itemCode": "00010271",
+    "description": "GINGER WHOLE-KG",
+    "descriptionKhmer": "ខ្ញីទាំងមូល (គីឡូ)",
+    "category": "other",
+    "subcategory": "other"
+  },
+  {
+    "barcode": "25054",
+    "itemCode": "00010408",
+    "description": "GINGER SLICE-KG",
+    "descriptionKhmer": "ខ្ញីហាន់ (គីឡូ)",
+    "category": "other",
+    "subcategory": "other"
+  },
+  {
+    "barcode": "23052",
+    "itemCode": "00010215",
+    "description": "CHING SUN",
+    "descriptionKhmer": "ជីងស៊ុន",
+    "category": "other",
+    "subcategory": "other"
+  },
+  {
+    "barcode": "24437",
+    "itemCode": "00010272",
+    "description": "WHITE RADISH-KG",
+    "descriptionKhmer": "ឆៃថាវស (គីឡូ)",
+    "category": "vegetable",
+    "subcategory": "root"
+  },
+  {
+    "barcode": "24772",
+    "itemCode": "00010303",
+    "description": "GALANGLE-KG",
+    "descriptionKhmer": "រំដេង (គីឡូ)",
+    "category": "other",
+    "subcategory": "other"
+  },
+  {
+    "barcode": "23020",
+    "itemCode": "00010186",
+    "description": "POTATO KG",
+    "descriptionKhmer": "ដំឡូងបារាំង គីឡូ",
+    "category": "vegetable",
+    "subcategory": "root"
+  },
+  {
+    "barcode": "23048",
+    "itemCode": "00010213",
+    "description": "BABY POTATO KG",
+    "descriptionKhmer": "ដំឡូងបារាំងតូច គីឡូ",
+    "category": "vegetable",
+    "subcategory": "root"
+  },
+  {
+    "barcode": "24757",
+    "itemCode": "00010291",
+    "description": "YAM BEANS-KG",
+    "descriptionKhmer": "សណ្ដែកដី គីឡូ",
+    "category": "vegetable",
+    "subcategory": "legume"
+  },
+  {
+    "barcode": "24776",
+    "itemCode": "00010306",
+    "description": "CHINESE KEY",
+    "descriptionKhmer": "មើមខ្ជាយ",
+    "category": "other",
+    "subcategory": "other"
+  },
+  {
+    "barcode": "24026",
+    "itemCode": "00010259",
+    "description": "ASPARAGUS",
+    "descriptionKhmer": "ស្ពៃ asparagus",
+    "category": "other",
+    "subcategory": "other"
+  },
+  {
+    "barcode": "24443",
+    "itemCode": "00010277",
+    "description": "CORN BABY FRESH-KG",
+    "descriptionKhmer": "ពោតបារាំងស្រស់-គីឡូ",
+    "category": "vegetable",
+    "subcategory": "corn"
+  },
+  {
+    "barcode": "23012",
+    "itemCode": "00010178",
+    "description": "CAPSICUM GREEN-KG",
+    "descriptionKhmer": "ម្ទេសប្លោកបៃតង (គីឡូ)",
+    "category": "other",
+    "subcategory": "other"
+  },
+  {
+    "barcode": "23013",
+    "itemCode": "00010179",
+    "description": "CAPSICUM YELLOW-KG",
+    "descriptionKhmer": "ម្ទេសប្លោកលឿង (គីឡូ)",
+    "category": "other",
+    "subcategory": "other"
+  },
+  {
+    "barcode": "23014",
+    "itemCode": "00010180",
+    "description": "CAPSICUM RED-KG",
+    "descriptionKhmer": "ម្ទេសប្លោកក្រហម (គីឡូ)",
+    "category": "other",
+    "subcategory": "other"
+  },
+  {
+    "barcode": "24031",
+    "itemCode": "00010264",
+    "description": "RED CHILI KG",
+    "descriptionKhmer": "ម្ទេសក្រហម គីឡូ",
+    "category": "vegetable",
+    "subcategory": "nightshade"
+  },
+  {
+    "barcode": "68055",
+    "itemCode": "00011456",
+    "description": "PEPPER BELL RED & GREEN 1XKG",
+    "descriptionKhmer": "ម្ទេសប្លោកក្រហម & បៃតង 1Xគីឡូ",
+    "category": "vegetable",
+    "subcategory": "nightshade"
+  },
+  {
+    "barcode": "68056",
+    "itemCode": "00011457",
+    "description": "PEPPER BELL RED & YELLOW 1XKG",
+    "descriptionKhmer": "ម្ទេសប្លោកក្រហម & លឿង 1Xគីឡូ",
+    "category": "vegetable",
+    "subcategory": "nightshade"
+  },
+  {
+    "barcode": "68057",
+    "itemCode": "00011458",
+    "description": "PEPPER BELL GREEN & YELLOW 1XKG",
+    "descriptionKhmer": "ម្ទេសប្លោកបៃតង & លឿង 1Xគីឡូ",
+    "category": "vegetable",
+    "subcategory": "nightshade"
+  },
+  {
+    "barcode": "23046",
+    "itemCode": "00010211",
+    "description": "CELERY-KG",
+    "descriptionKhmer": "ជីរវ៉ាន់ស៊ុយ (គីឡូ)",
+    "category": "vegetable",
+    "subcategory": "other_vegetable"
+  },
+  {
+    "barcode": "62570",
+    "itemCode": "00011058",
+    "description": "CELERY CHINESE KG",
+    "descriptionKhmer": "ជីរវ៉ាន់ស៊ុយចិន គីឡូ",
+    "category": "vegetable",
+    "subcategory": "other_vegetable"
+  },
+  {
+    "barcode": "23018",
+    "itemCode": "00010184",
+    "description": "RED CHILI MALAYSIA KG",
+    "descriptionKhmer": "ម្ទេសក្រហមម៉ាឡេស៊ី គីឡូ",
+    "category": "vegetable",
+    "subcategory": "nightshade"
+  },
+  {
+    "barcode": "23058",
+    "itemCode": "00010219",
+    "description": "GREEN CHILI MALAYSIA KG",
+    "descriptionKhmer": "ម្ទេសបៃតងម៉ាឡេស៊ី គីឡូ",
+    "category": "vegetable",
+    "subcategory": "nightshade"
+  },
+  {
+    "barcode": "24030",
+    "itemCode": "00010263",
+    "description": "KUY TEAV CHILLI",
+    "descriptionKhmer": "ម្ទេសគុយទាវ",
+    "category": "other",
+    "subcategory": "other"
+  },
+  {
+    "barcode": "24779",
+    "itemCode": "00010308",
+    "description": "ARCH SAT CHILLI",
+    "descriptionKhmer": "ម្ទេសអាកាសាត",
+    "category": "other",
+    "subcategory": "other"
+  },
+  {
+    "barcode": "25032",
+    "itemCode": "00010400",
+    "description": "GREEN LONG CAPSICUM KG",
+    "descriptionKhmer": "ម្ទេសប្លោកបៃតងវែង គីឡូ",
+    "category": "other",
+    "subcategory": "other"
+  },
+  {
+    "barcode": "24018",
+    "itemCode": "00010255",
+    "description": "EGGPLANT SMALL ROUND-KG",
+    "descriptionKhmer": "ត្រប់ស្រួយតូចមូល-គីឡូ",
+    "category": "vegetable",
+    "subcategory": "nightshade"
+  },
+  {
+    "barcode": "15206",
+    "itemCode": "00010020",
+    "description": "BOTTLEGOURD KG",
+    "descriptionKhmer": "ឃ្លោក គីឡូ",
+    "category": "other",
+    "subcategory": "other"
+  },
+  {
+    "barcode": "23047",
+    "itemCode": "00010212",
+    "description": "LEEK-KG",
+    "descriptionKhmer": "ខ្ទឹមបារាំង",
+    "category": "other",
+    "subcategory": "other"
+  },
+  {
+    "barcode": "24439",
+    "itemCode": "00010274",
+    "description": "MIXED VEGETABLE",
+    "descriptionKhmer": "បន្លែចម្រុះ",
+    "category": "other",
+    "subcategory": "other"
+  },
+  {
+    "barcode": "24762",
+    "itemCode": "00010295",
+    "description": "BEAN LONG KG",
+    "descriptionKhmer": "សណ្ដែកកួរ គីឡូ",
+    "category": "vegetable",
+    "subcategory": "legume"
+  },
+  {
+    "barcode": "24763",
+    "itemCode": "00010296",
+    "description": "BEAN WINGED",
+    "descriptionKhmer": "សណ្ដែកបាយ",
+    "category": "vegetable",
+    "subcategory": "legume"
+  },
+  {
+    "barcode": "24826",
+    "itemCode": "00010312",
+    "description": "TAMARIND RIPE-KG",
+    "descriptionKhmer": "អំពិលទុំ-គីឡូ",
+    "category": "fruit",
+    "subcategory": "other_fruit"
+  },
+  {
+    "barcode": "24920",
+    "itemCode": "00010348",
+    "description": "CHAYOTE KG",
+    "descriptionKhmer": "ត្រយ៉ូងចេក គីឡូ",
+    "category": "other",
+    "subcategory": "other"
+  },
+  {
+    "barcode": "25038",
+    "itemCode": "00010401",
+    "description": "GALIC FLOWER",
+    "descriptionKhmer": "ផ្កាខ្ទឹម",
+    "category": "other",
+    "subcategory": "other"
+  },
+  {
+    "barcode": "25041",
+    "itemCode": "00010403",
+    "description": "WATER BAMBOO SHOOT KG",
+    "descriptionKhmer": "ឫស្សីទឹក គីឡូ",
+    "category": "other",
+    "subcategory": "other"
+  },
+  {
+    "barcode": "24738",
+    "itemCode": "00012023",
+    "description": "BAMBOO SHOOT SLICE 150G",
+    "descriptionKhmer": "ឫស្សីហាន់ 150ក្រាម",
+    "category": "other",
+    "subcategory": "other"
+  },
+  {
+    "barcode": "24780",
+    "itemCode": "00012090",
+    "description": "TANG OR- 200G",
+    "descriptionKhmer": "តាងអ័រ- 200ក្រាម",
+    "category": "other",
+    "subcategory": "other"
+  },
+  {
+    "barcode": "24797",
+    "itemCode": "00012114",
+    "description": "JUNE GOURD LEAF 200G",
+    "descriptionKhmer": "ស្លឹកត្រសក់ 200ក្រាម",
+    "category": "other",
+    "subcategory": "other"
+  },
+  {
+    "barcode": "24801",
+    "itemCode": "00012116",
+    "description": "RIVER LEAF CREEPER 200G",
+    "descriptionKhmer": "ស្លឹកត្រកួនព្រៃ 200ក្រាម",
+    "category": "other",
+    "subcategory": "other"
+  },
+  {
+    "barcode": "24827",
+    "itemCode": "00012150",
+    "description": "PANDAN LEAF KG",
+    "descriptionKhmer": "ស្លឹកតើយ គីឡូ",
+    "category": "other",
+    "subcategory": "other"
+  },
+  {
+    "barcode": "68357",
+    "itemCode": "00014766",
+    "description": "HERB POLYGONUM 1XKG",
+    "descriptionKhmer": "ជីរអង្កាម 1Xគីឡូ",
+    "category": "other",
+    "subcategory": "other"
+  },
+  {
+    "barcode": "25030",
+    "itemCode": "00012365",
+    "description": "TAMARIND LEAF 50G",
+    "descriptionKhmer": "ស្លឹកអំពិល 50ក្រាម",
+    "category": "fruit",
+    "subcategory": "other_fruit"
+  },
+  {
+    "barcode": "23010",
+    "itemCode": "00010176",
+    "description": "ZUCHINI GREEN-KG",
+    "descriptionKhmer": "ត្រសក់ស្រូវបៃតង (គីឡូ)",
+    "category": "other",
+    "subcategory": "other"
+  },
+  {
+    "barcode": "23011",
+    "itemCode": "00010177",
+    "description": "ZUCHINI YELLOW-KG",
+    "descriptionKhmer": "ត្រសក់ស្រូវលឿង (គីឡូ)",
+    "category": "other",
+    "subcategory": "other"
+  },
+  {
+    "barcode": "25056",
+    "itemCode": "00010409",
+    "description": "WHITE ZUCCHINI-KG",
+    "descriptionKhmer": "ត្រសក់ស្រូវស គីឡូ",
+    "category": "other",
+    "subcategory": "other"
+  },
+  {
+    "barcode": "25022",
+    "itemCode": "00010393",
+    "description": "CAULIFLOWER-BK KG",
+    "descriptionKhmer": "ផ្កាខាត់ណា-BK គីឡូ",
+    "category": "vegetable",
+    "subcategory": "cruciferous"
+  },
+  {
+    "barcode": "25016",
+    "itemCode": "00010387",
+    "description": "CABBAGE WHITE ROUND-BK KG",
+    "descriptionKhmer": "ស្ពៃក្ដោបមូលស-BK គីឡូ",
+    "category": "vegetable",
+    "subcategory": "leafy"
+  },
+  {
+    "barcode": "24995",
+    "itemCode": "00010366",
+    "description": "BOK CHOY BABY -BK KG",
+    "descriptionKhmer": "ស្ពៃតឿតូច-BK គីឡូ",
+    "category": "vegetable",
+    "subcategory": "leafy"
+  },
+  {
+    "barcode": "24997",
+    "itemCode": "00010368",
+    "description": "CABBAGE CURLY- BK KG",
+    "descriptionKhmer": "ស្ពៃក្ដោបអង្គារ៍-BK គីឡូ",
+    "category": "vegetable",
+    "subcategory": "leafy"
+  },
+  {
+    "barcode": "25011",
+    "itemCode": "00010382",
+    "description": "CHINESE KALE-BK KG",
+    "descriptionKhmer": "ខាត់ណាខ្មែរ-BK គីឡូ",
+    "category": "vegetable",
+    "subcategory": "leafy"
+  },
+  {
+    "barcode": "25003",
+    "itemCode": "00010374",
+    "description": "BATAVIA LETTUCE-BK KG",
+    "descriptionKhmer": "សាឡាត់ BATAVIA-BK គីឡូ",
+    "category": "vegetable",
+    "subcategory": "leafy"
+  },
+  {
+    "barcode": "25008",
+    "itemCode": "00010379",
+    "description": "ICEBERG LETTUCE-BK KG",
+    "descriptionKhmer": "សាឡាត់ ICEBERG-BK គីឡូ",
+    "category": "vegetable",
+    "subcategory": "leafy"
+  },
+  {
+    "barcode": "25004",
+    "itemCode": "00010375",
+    "description": "LETTUCE LOCAL-BK KG",
+    "descriptionKhmer": "សាឡាត់ខ្មែរ-BK គីឡូ",
+    "category": "vegetable",
+    "subcategory": "leafy"
+  },
+  {
+    "barcode": "25000",
+    "itemCode": "00010371",
+    "description": "RED OAK LEAF-BK KG",
+    "descriptionKhmer": "សាឡាត់ RED OAK LEAF-BK គីឡូ",
+    "category": "other",
+    "subcategory": "other"
+  },
+  {
+    "barcode": "25001",
+    "itemCode": "00010372",
+    "description": "GREEN OAK LEAF-BK KG",
+    "descriptionKhmer": "សាឡាត់ GREEN OAK LEAF-BK គីឡូ",
+    "category": "other",
+    "subcategory": "other"
+  },
+  {
+    "barcode": "24998",
+    "itemCode": "00010369",
+    "description": "RED CORAL LOO ROSA BK KG",
+    "descriptionKhmer": "សាឡាត់ RED CORAL LOO ROSA BK គីឡូ",
+    "category": "other",
+    "subcategory": "other"
+  },
+  {
+    "barcode": "25002",
+    "itemCode": "00010373",
+    "description": "ROMAIN LUTTUCE-BK KG",
+    "descriptionKhmer": "សាឡាត់ ROMAIN-BK គីឡូ",
+    "category": "other",
+    "subcategory": "other"
+  },
+  {
+    "barcode": "25005",
+    "itemCode": "00010376",
+    "description": "FRENCH BEAN-BK KG",
+    "descriptionKhmer": "សណ្ដែកបារាំង-BK គីឡូ",
+    "category": "vegetable",
+    "subcategory": "legume"
+  },
+  {
+    "barcode": "25018",
+    "itemCode": "00010389",
+    "description": "GREEN BEAN-BK KG",
+    "descriptionKhmer": "សណ្ដែកបៃតង-BK គីឡូ",
+    "category": "vegetable",
+    "subcategory": "legume"
+  },
+  {
+    "barcode": "25015",
+    "itemCode": "00010386",
+    "description": "GREEN TOMATO-BK KG",
+    "descriptionKhmer": "ប៉េងប៉ោះបៃតង-BK គីឡូ",
+    "category": "vegetable",
+    "subcategory": "nightshade"
+  },
+  {
+    "barcode": "25006",
+    "itemCode": "00010377",
+    "description": "CHERRY TOMATO-BK KG",
+    "descriptionKhmer": "ប៉េងប៉ោះឆឺរី-BK គីឡូ",
+    "category": "fruit",
+    "subcategory": "berry"
+  },
+  {
+    "barcode": "69511",
+    "itemCode": "00014741",
+    "description": "LONGAN KOH ANLONG CHEN 2",
+    "descriptionKhmer": "ផ្លែតាង៉ែនកោះអន្លង់ចិន 2",
+    "category": "fruit",
+    "subcategory": "tropical"
+  },
+  {
+    "barcode": "8847102590044",
+    "itemCode": "10001379",
+    "description": "SALAD BATAVIA 250G",
+    "descriptionKhmer": "សាឡាត់ BATAVIA 250ក្រាម",
+    "category": "other",
+    "subcategory": "other"
+  },
+  {
+    "barcode": "8847102590099",
+    "itemCode": "10001382",
+    "description": "SALAD FRISEE 250G",
+    "descriptionKhmer": "សាឡាត់ FRISEE 250ក្រាម",
+    "category": "other",
+    "subcategory": "other"
+  },
+  {
+    "barcode": "8847102590129",
+    "itemCode": "10001384",
+    "description": "MIX SALAD 250G",
+    "descriptionKhmer": "សាឡាត់ចម្រុះ 250ក្រាម",
+    "category": "other",
+    "subcategory": "other"
+  },
+  {
+    "barcode": "8847102590082",
+    "itemCode": "10001380",
+    "description": "SALAD RED OAK LEAF 250G",
+    "descriptionKhmer": "សាឡាត់ RED OAK LEAF 250ក្រាម",
+    "category": "other",
+    "subcategory": "other"
+  },
+  {
+    "barcode": "8847102590075",
+    "itemCode": "10001381",
+    "description": "SALAD GREEN OAK LEAF 250G",
+    "descriptionKhmer": "សាឡាត់ GREEN OAK LEAF 250ក្រាម",
+    "category": "other",
+    "subcategory": "other"
+  },
+  {
+    "barcode": "8847102590051",
+    "itemCode": "10001383",
+    "description": "SALAD LOLO ROSA 250G",
+    "descriptionKhmer": "សាឡាត់ LOLO ROSA 250ក្រាម",
+    "category": "other",
+    "subcategory": "other"
+  },
+  {
+    "barcode": "8847102590068",
+    "itemCode": "10001378",
+    "description": "SALAD ROMAINE 250G",
+    "descriptionKhmer": "សាឡាត់ ROMAINE 250ក្រាម",
+    "category": "other",
+    "subcategory": "other"
+  },
+  {
+    "barcode": "8847102590013",
+    "itemCode": "10001377",
+    "description": "SALAD ROQUETTE 250G",
+    "descriptionKhmer": "សាឡាត់ ROQUETTE 250ក្រាម",
+    "category": "other",
+    "subcategory": "other"
+  },
+  {
+    "barcode": "23040",
+    "itemCode": "00010205",
+    "description": "GREEN CABBAGE-KG",
+    "descriptionKhmer": "ស្ពៃក្ដោបបៃតង-គីឡូ",
+    "category": "vegetable",
+    "subcategory": "leafy"
+  },
+  {
+    "barcode": "24440",
+    "itemCode": "00010275",
+    "description": "CHIVE FLOWER",
+    "descriptionKhmer": "ផ្កាខ្ទឹម",
+    "category": "other",
+    "subcategory": "other"
+  },
+  {
+    "barcode": "24447",
+    "itemCode": "00010281",
+    "description": "CHIVE LEAF",
+    "descriptionKhmer": "ស្លឹកខ្ទឹម",
+    "category": "other",
+    "subcategory": "other"
+  },
+  {
+    "barcode": "23007",
+    "itemCode": "00011896",
+    "description": "MUSHROOM APRECATE SMALL",
+    "descriptionKhmer": "ផ្សិតអូស្រ្តាលីតូច",
+    "category": "vegetable",
+    "subcategory": "mushroom"
+  },
+  {
+    "barcode": "23019",
+    "itemCode": "00010185",
+    "description": "CARROT KG",
+    "descriptionKhmer": "ការ៉ុត គីឡូ",
+    "category": "vegetable",
+    "subcategory": "root"
+  },
+  {
+    "barcode": "23031",
+    "itemCode": "00010197",
+    "description": "WHITE GARLIC-KG",
+    "descriptionKhmer": "ខ្ទឹមស (គីឡូ)",
+    "category": "vegetable",
+    "subcategory": "root"
+  },
+  {
+    "barcode": "23021",
+    "itemCode": "00010187",
+    "description": "ONION RED-KG",
+    "descriptionKhmer": "ខ្ទឹមបារាំងក្រហម (គីឡូ)",
+    "category": "vegetable",
+    "subcategory": "root"
+  },
+  {
+    "barcode": "23022",
+    "itemCode": "00010188",
+    "description": "ONION YELLOW-KG",
+    "descriptionKhmer": "ខ្ទឹមបារាំងលឿង (គីឡូ)",
+    "category": "vegetable",
+    "subcategory": "root"
+  },
+  {
+    "barcode": "64421",
+    "itemCode": "00012984",
+    "description": "ONION 500G PACK",
+    "descriptionKhmer": "ខ្ទឹមបារាំង 500ក្រាម",
+    "category": "vegetable",
+    "subcategory": "root"
+  },
+  {
+    "barcode": "23025",
+    "itemCode": "00010191",
+    "description": "RED RADISH-KG",
+    "descriptionKhmer": "ឆៃថាវក្រហម",
+    "category": "vegetable",
+    "subcategory": "root"
+  },
+  {
+    "barcode": "23032",
+    "itemCode": "00010198",
+    "description": "SHALLOT PEEL OFF 500G",
+    "descriptionKhmer": "ខ្ទឹមក្រហមបក 500ក្រាម",
+    "category": "other",
+    "subcategory": "other"
+  },
+  {
+    "barcode": "65834",
+    "itemCode": "00013262",
+    "description": "CHILLI RED-KG",
+    "descriptionKhmer": "ម្ទេសក្រហម-គីឡូ",
+    "category": "other",
+    "subcategory": "other"
+  },
+  {
+    "barcode": "24650",
+    "itemCode": "00014143",
+    "description": "YELLOW CORN 2'S",
+    "descriptionKhmer": "ពោតលឿង 2ផ្លែ",
+    "category": "vegetable",
+    "subcategory": "corn"
+  },
+  {
+    "barcode": "23051",
+    "itemCode": "00011878",
+    "description": "WHITE CORN 2'S",
+    "descriptionKhmer": "ពោតស 2ផ្លែ",
+    "category": "vegetable",
+    "subcategory": "corn"
+  },
+  {
+    "barcode": "24905",
+    "itemCode": "00012272",
+    "description": "PURPLE WHITE CORN 2'S",
+    "descriptionKhmer": "ពោតស្វាយស 2ផ្លែ",
+    "category": "vegetable",
+    "subcategory": "corn"
+  },
+  {
+    "barcode": "62571",
+    "itemCode": "00012426",
+    "description": "EGGPLANT-KG",
+    "descriptionKhmer": "ត្រប់-គីឡូ",
+    "category": "vegetable",
+    "subcategory": "nightshade"
+  },
+  {
+    "barcode": "23090",
+    "itemCode": "00010238",
+    "description": "MANGO GREEN",
+    "descriptionKhmer": "ស្វាយខ្ចី",
+    "category": "fruit",
+    "subcategory": "tropical"
+  },
+  {
+    "barcode": "24759",
+    "itemCode": "00010292",
+    "description": "PUMPKIN BIG-KG",
+    "descriptionKhmer": "ល្ពៅធំ-គីឡូ",
+    "category": "vegetable",
+    "subcategory": "squash"
+  },
+  {
+    "barcode": "24760",
+    "itemCode": "00010293",
+    "description": "PAPAYA GREEN",
+    "descriptionKhmer": "ល្ហុងខ្ចី",
+    "category": "fruit",
+    "subcategory": "tropical"
+  },
+  {
+    "barcode": "24761",
+    "itemCode": "00010294",
+    "description": "WAX GOURD",
+    "descriptionKhmer": "ត្រឡាច",
+    "category": "other",
+    "subcategory": "other"
+  },
+  {
+    "barcode": "24020",
+    "itemCode": "00010257",
+    "description": "WAX GOURD",
+    "descriptionKhmer": "ត្រឡាច",
+    "category": "other",
+    "subcategory": "other"
+  }
+]
